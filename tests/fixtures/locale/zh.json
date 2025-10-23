@@ -1,0 +1,10 @@
+{
+  "greeting": "Hello {name}!",
+  "welcome_message": "Welcome to our {siteName}, {name}",
+  "items_count": "You have {count} items in your {container}",
+  "nested": {
+    "deeply": {
+      "greeting": "Hello {firstName} {lastName}!"
+    }
+  }
+}

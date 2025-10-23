@@ -1,0 +1,5 @@
+{
+  "greeting": "Hello {name}!",
+  "welcome_message": "Welcome to our {siteName}",
+  "items_count": "You have {count} items"
+}
